@@ -1,85 +1,101 @@
 # Hackathon DQLab - Retail Crisis & Recovery Visualization Challenge
 
-Repositori ini berisi solusi saya untuk hackathon DQLab bertema **Retail Crisis & Recovery Visualization Challenge using Python**. Fokus utama proyek ini adalah membangun analisis produk **Rising Star** dan **Potential Packaging** dari data transaksi retail, lalu mengekspor hasilnya ke Excel dan visualisasi siap presentasi.
+[![DQLab Hackathon](https://img.shields.io/badge/DQLab-Hackathon%20Challenge-0f8b4c?style=for-the-badge&logo=github)](https://github.com/kevinnaufaldany/Hackathon-DQLab-Python)
+[![Rank 47](https://img.shields.io/badge/Certificate-Rank%20%2347%20of%20464-1f6feb?style=for-the-badge)](certificate-kevin-rank47-of-464.pdf)
+[![Top 100 Finalist](https://img.shields.io/badge/Status-Top%20100%20Finalist-ffb703?style=for-the-badge)](certificate-kevin-rank47-of-464.pdf)
 
-## Ringkasan Pencapaian
+Repositori ini mendokumentasikan solusi saya untuk hackathon DQLab bertema **Retail Crisis & Recovery Visualization Challenge using Python**. Fokus utamanya adalah membangun analisis **Rising Star** dan **Potential Packaging** dari transaksi retail, lalu mengubahnya menjadi output yang siap dipresentasikan dalam bentuk Excel dan visualisasi.
 
-- **Kompetisi**: DQLab Hackathon - Retail Crisis & Recovery Visualization Challenge using Python
-- **Peringkat sertifikat**: **Rank #47 out of 464 participants**
+## Snapshot Pencapaian
+
+**Certificate Highlights**
+
+- **Peringkat**: **#47 dari 464 peserta**
 - **Status**: **Top 100 Finalist**
 - **Tanggal sertifikat**: **9 May 2026**
 - **Certificate ID**: **#DQLABHCK100V2UALGOQ**
 
-Sertifikat tersebut diterbitkan oleh DQLab, dengan dukungan kolaborasi branding yang terlihat pada sertifikat dari **DQLab Better Training** dan **UjiKompetensi.com**.
+Sertifikat ini menunjukkan hasil kompetitif saya pada challenge tersebut, dengan dukungan branding DQLab, Better Training, dan UjiKompetensi.com yang terlihat pada dokumen sertifikat.
 
-## Tentang Proyek
+## Preview Hasil
 
-Tujuan utama skrip ini adalah mengolah transaksi penjualan retail untuk menghasilkan dua output bisnis:
+![Rising Star Index](rising_star_index.png)
 
-1. **Rising Star**
-   - Mengidentifikasi produk yang menunjukkan pertumbuhan konsisten.
-   - Menggunakan moving average harian dan sesi kenaikan terpanjang.
-   - Memberikan ringkasan produk dengan growth percentage dan total penjualan.
+![Rising Star Actual](rising_star_actual.png)
 
-2. **Potential Packaging**
-   - Mencari association rules yang berkaitan dengan produk Rising Star.
-   - Menyusun peluang bundling / cross-sell berbasis lift, support, dan confidence.
-   - Menyimpan hasil dalam format yang siap dibaca oleh tim bisnis.
+## Project Overview
 
-## Kenapa Repositori Ini Dibuat
+Solusi ini mengolah data transaksi retail untuk menghasilkan dua keluaran bisnis utama:
 
-Repositori ini saya susun sebagai dokumentasi yang rapi dan profesional agar teman-teman bisa melihat implementasi aktual yang dipakai, bukan hanya output akhirnya. Karena itu, versi kode utama saya tempatkan di folder:
+### 1. Rising Star Analysis
 
-- [Rank1_solusi-retail/solusi-retail.py](Rank1_solusi-retail/solusi-retail.py)
+- Mengidentifikasi produk dengan pertumbuhan konsisten.
+- Menggunakan moving average harian untuk membaca tren.
+- Menentukan sesi kenaikan terpanjang per produk.
+- Menyajikan growth percentage dan total penjualan.
 
-Folder tersebut saya jadikan referensi utama agar struktur solusinya tetap jelas dan mudah diikuti.
+### 2. Potential Packaging Analysis
 
-## Struktur Repository
+- Membangun association rules berbasis Apriori.
+- Menyeleksi rule yang terkait dengan produk Rising Star.
+- Memfokuskan hasil pada peluang bundling dan cross-sell.
+- Mengekspor rule yang paling relevan untuk pembaca bisnis.
+
+## Repository Layout
 
 ```text
 .
 ├── README.md
-├── solusi-retail.py
+├── rank47_retail_solution.py
 ├── data_penjualan.xlsx
 ├── certificate-kevin-rank47-of-464.pdf
 ├── SOAL-HACKATHON.pdf
 ├── retail_insight.xlsx
 ├── rising_star_index.png
 ├── rising_star_actual.png
-└── Rank1_solusi-retail/
-    └── solusi-retail.py
+└── reference-rank1/
+      ├── README.md
+      └── solusi-retail.py
 ```
 
-## Fitur Utama Script
+## File Highlights
 
-- Pembersihan data transaksi retail
+- [rank47_retail_solution.py](rank47_retail_solution.py): implementasi solusi utama milik saya
+- [reference-rank1/solusi-retail.py](reference-rank1/solusi-retail.py): referensi pembanding dari peringkat 1
+- [reference-rank1/README.md](reference-rank1/README.md): penjelasan kenapa folder tersebut dijadikan acuan pembanding
+
+## Why This Repository Exists
+
+Repositori ini dibuat sebagai portofolio teknis yang rapi. Solusi utama saya berada di level peringkat 47, sementara folder `reference-rank1` saya pertahankan sebagai pembanding agar pembaca bisa melihat bagaimana pendekatan rank 1 dikurasi sebagai acuan, bukan sebagai hasil saya.
+
+## Main Features
+
+- Data cleansing transaksi retail
 - Agregasi penjualan harian per produk
 - Moving average untuk deteksi tren naik
-- Identifikasi sesi pertumbuhan terpanjang
-- Association rules dengan Apriori
-- Ekspor hasil ke Excel dengan formatting
-- Visualisasi dua grafik:
-  - indeks pertumbuhan relatif
-  - nilai penjualan asli
+- Identifikasi pertumbuhan beruntun terpanjang
+- Apriori association rules untuk packaging insight
+- Export Excel dengan formatting profesional
+- Dua visualisasi utama untuk presentasi
 
-## Cara Menjalankan
+## How to Run
 
-Pastikan file dataset tersedia di folder yang sama dengan script utama.
+Pastikan file data tersedia di folder repository, lalu jalankan:
 
 ```bash
-python solusi-retail.py
+python rank47_retail_solution.py
 ```
 
-Output yang dihasilkan:
+Output yang akan dibuat:
 
 - `retail_insight.xlsx`
 - `rising_star_index.png`
 - `rising_star_actual.png`
 
-## Catatan Implementasi
+## Implementation Notes
 
-Script sudah dibuat dengan fallback agar tetap bisa dijalankan meskipun paket `mlxtend` belum tersedia. Ini membuat solusi tetap lebih aman untuk lingkungan yang berbeda.
+Script ini memiliki fallback untuk environment yang belum memasang `mlxtend`, sehingga solusi tetap bisa dijalankan di berbagai mesin pengembangan.
 
 ## Acknowledgements
 
-Terima kasih kepada **DQLab** atas penyelenggaraan hackathon dan materi tantangan yang sangat menarik. Proyek ini saya dokumentasikan sebagai bagian dari hasil pembelajaran dan kompetisi saya di bidang data analysis dan retail analytics.
+Terima kasih kepada **DQLab** atas penyelenggaraan hackathon dan materi tantangan yang sangat menarik. Proyek ini saya dokumentasikan sebagai bagian dari portofolio analisis data retail dan pembelajaran end-to-end dari proses cleansing sampai visualisasi.
